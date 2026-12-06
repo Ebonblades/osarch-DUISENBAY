@@ -32,10 +32,8 @@ Finished: <HH:MM>
 - **19:** `robocopy /?` — `/mir` mirrors a directory tree (equivalent to `/e` plus `/purge`), `/xf *.txt` excludes files matching `*.txt`, and `/log:<file>` redirects output status to a log file.
 
 ## Five hardest
-`evidence/output-for-five-hardest.txt` — redirected output of challenges `<#1>, <#2>, <#3>, <#4>, <#5>`.
 
 ## Challenge 20 result
-- `<Write what the final output line of sfc /verifyonly means, e.g., "Windows Resource Protection did not find any integrity violations" means all protected OS files were verified and match their valid cached copies.>`
 
 ## What did not work the first time
 - Scan did not work the first time as there was a process already running
