@@ -38,7 +38,7 @@ Verification 100% complete.
 
 Windows Resource Protection did not find any integrity violations.
 ## What did not work the first time
-- Scan did not work the first time as there was a process already running. Challenge 13 at first sent an error, which was the result of an error inside the input command.
+- Scan did not work the first time as there was a process already running. Challenge 13 at first sent an error, which was the result of an inconsistent command structure.
 
 ## AI use
 Used Gemini AI to form a proper appearance of the table, asked help for the challenge 13 and 14 as commands I inserted were not correct the first time
