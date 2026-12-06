@@ -1,0 +1,96 @@
+=== 13: who listens on port 135 ===
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1068
+  TCP    [::]:135               [::]:0                 LISTENING       1068
+=== 17: files in C:\Windows\Logs changed in last 7 days ===  /p C:\Windows\Logs /s /d +11/29/2026
+"CBS"
+"IsolationSession.log"
+"MeasuredBoot"
+"MoSetup"
+"PITR"
+"SetupRecoveryDataTask"
+"SIH"
+"StorGroupPolicy.log"
+"waasmedic"
+"WindowsUpdate"
+"WinREAgent"
+"CBS.log"
+"dism.log"
+"0000000027-0000000000.json"
+"0000000027-0000000000.log"
+"UpdateAgent.log"
+"service.0.etl"
+"PITR.log"
+"PointInTimeRestore.etl"
+"diagerr.xml"
+"diagwrn.xml"
+"setupact.log"
+"setuperr.log"
+"SIH.20261206.085705.448.1.etl"
+"waasmedic.20261206_165635_364.etl"
+"waasmedic.20261206_165910_469.etl"
+"waasmedic.20261206_170104_261.etl"
+"waasmedic.20261206_170412_944.etl"
+"waasmedic.20261206_170646_529.etl"
+"waasmedic.20261206_171144_997.etl"
+"waasmedic.20261206_171439_976.etl"
+"waasmedic.20261206_171730_393.etl"
+"waasmedic.20261206_172325_661.etl"
+"waasmedic.20261206_173323_233.etl"
+"waasmedic.20261206_173528_029.etl"
+"waasmedic.20261206_173706_569.etl"
+"waasmedic.20261206_173820_242.etl"
+"waasmedic.20261206_174059_496.etl"
+"waasmedic.20261206_174209_435.etl"
+"waasmedic.20261206_180038_493.etl"
+"waasmedic.20261206_180138_599.etl"
+"WindowsUpdate.20261206.085641.257.1.etl"
+"WindowsUpdate.20261206.085641.257.10.etl"
+"WindowsUpdate.20261206.085641.257.11.etl"
+"WindowsUpdate.20261206.085641.257.12.etl"
+"WindowsUpdate.20261206.085641.257.13.etl"
+"WindowsUpdate.20261206.085641.257.2.etl"
+"WindowsUpdate.20261206.085641.257.3.etl"
+"WindowsUpdate.20261206.085641.257.4.etl"
+"WindowsUpdate.20261206.085641.257.5.etl"
+"WindowsUpdate.20261206.085641.257.6.etl"
+"WindowsUpdate.20261206.085641.257.7.etl"
+"WindowsUpdate.20261206.085641.257.8.etl"
+"WindowsUpdate.20261206.085641.257.9.etl"
+"setupact.log"
+=== 18: last boot time === >>findstr /i "Boot Time"
+System Boot Time:              12/6/2026, 8:54:20 AM
+Boot Device:                   \Device\HarddiskVolume1
+Time Zone:                     (UTC-08:00) Pacific Time (US & Canada)
+=== 19: robocopy mirror C:\dojo to C:\dojo-copy ===  C:\dojo C:\dojo-copy /mir /xf *.txt /log:C:\dojo-robocopy.log
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Sunday, December 6, 2026 10:53:55 AM
+   Source : C:\dojo\
+     Dest : C:\dojo-copy\
+
+    Files : *.*
+	    
+Exc Files : *.txt
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	                   1	C:\dojo\
+	                   0	C:\dojo\a\
+	                   0	C:\dojo\a\b\
+	                   0	C:\dojo\a\b\c\
+	                   2	C:\dojo\evidence\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         5         0         5         0         0         0
+   Files :         3         0         3         0         0         0
+   Bytes :       545         0       545         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Sunday, December 6, 2026 10:53:55 AM
+
+=== 20: sfc verifyonly ===  /verifyonly
