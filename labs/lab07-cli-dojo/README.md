@@ -21,7 +21,7 @@ Finished: <HH:MM>
 | 13 | Show which PID is listening on port 135 | `netstat -ano \| findstr :135` | `10:13 AM` |
 | 14 | Turn that PID into a program name — one command | `tasklist /fi "PID eq 1068"` | `10:16 AM` |
 | 15 | Start Notepad, then end it from the command line | `start notepad && taskkill /im notepad.exe /f` | `10:18 AM` |
-| 16 | List every `svchost.exe` with the services running inside it | `tasklist /svc /fi "imagename eq svchost.exe"` | `10:19` |
+| 16 | List every `svchost.exe` with the services running inside it | `tasklist /svc /fi "imagename eq svchost.exe"` | `10:19 AM` |
 | 17 | List the files in `C:\Windows\Logs` (and below) changed in the last 7 days | `forfiles /p C:\Windows\Logs /s /d +11/29/2026` | `10:27 AM` |
 | 18 | Show when this machine last booted — one line only (Administrator) | `systeminfo \| findstr /i "Boot Time"` | `10:30 AM` |
 | 19 | Mirror `C:\dojo` to `C:\dojo-copy`, skip `*.txt` files, and write a log file | `robocopy C:\dojo C:\dojo-copy /mir /xf *.txt /log:C:\dojo-robocopy.log` | `10:39 AM` |
