@@ -94,3 +94,6 @@ Exc Files : *.txt
    Ended : Sunday, December 6, 2026 10:53:55 AM
 
 === 20: sfc verifyonly ===  /verifyonly
+Verification 100% complete.
+
+Windows Resource Protection did not find any integrity violations.
