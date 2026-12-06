@@ -25,18 +25,20 @@ Finished: <HH:MM>
 | 17 | List the files in `C:\Windows\Logs` (and below) changed in the last 7 days | `forfiles /p C:\Windows\Logs /s /d +11/29/2026` | `10:27 AM` |
 | 18 | Show when this machine last booted — one line only (Administrator) | `systeminfo \| findstr /i "Boot Time"` | `10:30 AM` |
 | 19 | Mirror `C:\dojo` to `C:\dojo-copy`, skip `*.txt` files, and write a log file | `robocopy C:\dojo C:\dojo-copy /mir /xf *.txt /log:C:\dojo-robocopy.log` | `10:39 AM` |
-| 20 | Check the protected system files without repairing them (Administrator) | `sfc /verifyonly` | `<HH:MM>` |
+| 20 | Check the protected system files without repairing them (Administrator) | `sfc /verifyonly` | `11:13 AM` |
 
 ## Read the help
 - **17:** `forfiles /?` — `/p` sets the starting directory, `/s` searches subdirectories recursively, and `/d +<date>` selects files with a last-modified date greater than or equal to the specified date.
 - **19:** `robocopy /?` — `/mir` mirrors a directory tree (equivalent to `/e` plus `/purge`), `/xf *.txt` excludes files matching `*.txt`, and `/log:<file>` redirects output status to a log file.
 
 ## Five hardest
-
+`evidence/output-for-five-hardest.txt` — output of challenges 13, 17, 18, 19, and 20.
 ## Challenge 20 result
+Verification 100% complete.
 
+Windows Resource Protection did not find any integrity violations.
 ## What did not work the first time
-- Scan did not work the first time as there was a process already running
+- Scan did not work the first time as there was a process already running. Challenge 13 at first sent an error, which was the result of an error inside the input command.
 
 ## AI use
-Used Gemini to verify CMD command syntax and help switches prior to executing the commands in the Windows VM.
+Used Gemini AI to form a proper appearance of the table, asked help for the challenge 13 and 14 as commands I inserted were not correct the first time
