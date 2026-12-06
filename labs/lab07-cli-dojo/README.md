@@ -1,6 +1,6 @@
 # Lab 7 — CLI dojo
 
-Pair: Duisenbay Bauyrzhan + <partner name or Solo>
+Pair: Duisenbay Bauyrzhan + Maratov Anuar
 Started: 09:19
 Finished: <HH:MM>
 
