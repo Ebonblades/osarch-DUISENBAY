@@ -2,7 +2,7 @@
 
 Pair: Duisenbay Bauyrzhan + Maratov Anuar
 Started: 09:19
-Finished: <HH:MM>
+Finished: 11:18
 
 | # | Challenge | Command | Time |
 |---|---|---|---|
