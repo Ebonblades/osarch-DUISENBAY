@@ -41,4 +41,4 @@ Windows Resource Protection did not find any integrity violations.
 - Scan did not work the first time as there was a process already running. Challenge 13 at first sent an error, which was the result of an inconsistent command structure.
 
 ## AI use
-Used Gemini AI to form a proper appearance of the table, asked help for the challenge 13 and 14 as commands I inserted were not correct the first time
+Used Gemini AI to form a table for 20 challenges, asked help for the challenge 13 and 14 as commands I inserted were not correct the first time, not outputting PID which was the issue with command structure
