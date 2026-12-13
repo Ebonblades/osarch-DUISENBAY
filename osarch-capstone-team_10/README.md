@@ -1,6 +1,7 @@
 ﻿# osarch-capstone-team_10
 
-* **Team Name:** osarch-capstone-team_10
+* **Team Name:** Team 10
+  
 * **Variant:** [Variant 2 — Pixel Steppe Studio]
 * **Members & Roles:**
   * @[Bauyrzhan Duisenbay] - [Linux & Services Administrator: Configures the Linux server VM, OpenSSH daemon, internal Git repositories, and staging web server.
