@@ -1,0 +1,2 @@
+$ shellcheck scripts/bandit.sh
+exit code: 0

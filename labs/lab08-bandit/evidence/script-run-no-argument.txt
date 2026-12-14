@@ -1,0 +1,4 @@
+$ ./scripts/bandit.sh
+Error: expected exactly one argument, got 0.
+Usage: ./scripts/bandit.sh <level>
+exit code: 1
