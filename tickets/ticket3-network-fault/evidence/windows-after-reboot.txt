@@ -1,0 +1,57 @@
+Pinging 10.0.2.1 with 32 bytes of data:
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 10.0.2.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=79ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=79ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=79ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=77ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 77ms, Maximum = 79ms, Average = 78ms
+
+Pinging google.com [142.251.13.101] with 32 bytes of data:
+Reply from 142.251.13.101: bytes=32 time=87ms TTL=128
+Reply from 142.251.13.101: bytes=32 time=87ms TTL=128
+Reply from 142.251.13.101: bytes=32 time=87ms TTL=128
+Reply from 142.251.13.101: bytes=32 time=86ms TTL=128
+
+Ping statistics for 142.251.13.101:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 86ms, Maximum = 87ms, Average = 86ms
+New connections will be remembered.
+
+There are no entries in the list.
+
+# Copyright (c) 1993-2009 Microsoft Corp.
+#
+# This is a sample HOSTS file used by Microsoft TCP/IP for Windows.
+#
+# This file contains the mappings of IP addresses to host names. Each
+# entry should be kept on an individual line. The IP address should
+# be placed in the first column followed by the corresponding host name.
+# The IP address and the host name should be separated by at least one
+# space.
+#
+# Additionally, comments (such as these) may be inserted on individual
+# lines or following the machine name denoted by a '#' symbol.
+#
+# For example:
+#
+#      102.54.94.97     rhino.acme.com          # source server
+#       38.25.63.10     x.acme.com              # x client host
+
+# localhost name resolution is handled within DNS itself.
+#	127.0.0.1       localhost
+#	::1             localhost
