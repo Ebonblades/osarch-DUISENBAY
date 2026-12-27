@@ -1,5 +1,5 @@
 # Lab 9 — The Help-System Scavenger Hunt
-
+Pair: Bauyrzhan Duisenbay/ Anuar Maratov
 ## Part 1: PowerShell 7 Help Questions
 
 ### Q1 — Stop a service
