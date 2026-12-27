@@ -14,7 +14,7 @@
 +----+------------------------------------+      +--------------------------------------+----+
 | Windows Node (Staff Workstation)        |      | Linux Node (Studio Server)                |
 | OS: Windows 11 Guest                    |      | OS: Ubuntu Server Guest                   |
-| IP: 192.168.3.41                        |<---->| IP: 192.168.3.40                          |
+| IP: 192.168.1.146                       |<---->| IP: 192.168.1.119                        |
 | Network: VirtualBox Bridged Adapter     | Ping | Network: VirtualBox Bridged Adapter       |
 |                                         | SSH  |                                           |
 | Responsibilities:                       | HTTP | Responsibilities:                         |
